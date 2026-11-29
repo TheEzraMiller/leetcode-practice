@@ -7,6 +7,7 @@
 | 2026-11-26 | [#1 Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays, Hash tables, Complexity analysis | O(n) | O(n) | Hints |
 | 2026-11-27 | [#15 3Sum](https://leetcode.com/problems/3sum/) | Medium | Arrays, Hash tables, Sorting, Two pointers, Deduplication, Automated testing | O(n²) | O(n) | Guided |
 | 2026-11-29 | [#217 Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Sorting, Early return, Complexity analysis, Automated testing | O(n log n) | O(n) | Independent |
+| 2026-11-29 | [#20 Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Strings, Stacks, Arrays, Edge cases | O(n) | O(n) | Studied |
 
 ## Assistance Levels
 
