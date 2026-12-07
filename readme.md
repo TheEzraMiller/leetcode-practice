@@ -9,6 +9,7 @@
 | 2026-11-29 | [#217 Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Sorting, Early return, Complexity analysis, Automated testing | O(n log n) | O(n) | Independent |
 | 2026-11-29 | [#20 Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Strings, Stacks, Arrays, Edge cases | O(n) | O(n) | Studied |
 | 2026-12-05 | [#121 Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays, Running minimum, Single-pass optimisation | O(n) | O(1) | Hints |
+| 2026-12-07 | [#125 Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings, Two pointers, Character filtering | O(n) | O(n) | Independent |
 
 ## Assistance Levels
 
@@ -23,4 +24,12 @@
 
 ```shell
 node --test easy/0121-Best-Time-to-Buy-and-Sell-Stock-test.ts
+```
+
+## Run Python3 tests
+
+```shell
+clear; python3 easy/p0125_valid_palindrome_test.py -v
+
+clear; python3 easy/p0125_valid_palindrome_test.py -v -k test_example_3
 ```
