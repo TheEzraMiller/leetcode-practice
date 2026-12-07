@@ -33,3 +33,10 @@ clear; python3 easy/p0125_valid_palindrome_test.py -v
 
 clear; python3 easy/p0125_valid_palindrome_test.py -v -k test_example_3
 ```
+
+## Run Go tests
+
+```shell
+go test ./easy -v
+go test ./easy -v -run '^TestExample1$'
+```
