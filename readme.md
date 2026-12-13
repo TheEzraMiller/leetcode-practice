@@ -10,6 +10,7 @@
 | 2026-11-29 | [#20 Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Strings, Stacks, Arrays, Edge cases | O(n) | O(n) | Studied |
 | 2026-12-05 | [#121 Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays, Running minimum, Single-pass optimisation | O(n) | O(1) | Hints |
 | 2026-12-07 | [#125 Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings, Two pointers, Character filtering | O(n) | O(n) | Independent |
+| 2026-12-13 | [#242 Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Strings, Sorting | O(n log n) | O(n) | Independent |
 
 ## Assistance Levels
 
