@@ -11,7 +11,8 @@
 | 2026-12-05 | TypeScript | [#121 Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy       | Arrays, Running minimum, Single-pass optimisation                            | O(n)       | O(1)  | Hints       |
 | 2026-12-07 | Python     | [#125 Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)                               | Easy       | Strings, Two pointers, Character filtering                                   | O(n)       | O(n)  | Independent |
 | 2026-12-13 | Go         | [#242 Valid Anagram](https://leetcode.com/problems/valid-anagram/)                                     | Easy       | Strings, Sorting                                                             | O(n log n) | O(n)  | Independent |
-| 2026-12-14 | PHP        | Quest: Array I (3/3)                                                                                   | Easy       | Arrays, Iteration, Concatenation                                             | O(n)       | O(1)* | Independent |
+| 2026-12-14 | PHP        | Quest: Data Structures and Algorithms - Array I (3/3)                                                  | Easy       | Arrays, Iteration, Concatenation                                             | O(n)       | O(1)* | Independent |
+| 2026-12-17 | SQL        | Quest: Database - SQL 1 (4/4)                                                                          | Easy       | LEFT JOIN, Self-joins, Filtering, NULL handling, Modulo, Sorting             | —          | —     | Independent |
 
 ## Assistance Levels
 
