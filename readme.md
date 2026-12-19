@@ -13,6 +13,7 @@
 | 2026-12-13 | Go         | [#242 Valid Anagram](https://leetcode.com/problems/valid-anagram/)                                     | Easy       | Strings, Sorting                                                             | O(n log n) | O(n)  | Independent |
 | 2026-12-14 | PHP        | Quest: Data Structures and Algorithms - Array I (3/3)                                                  | Easy       | Arrays, Iteration, Concatenation                                             | O(n)       | O(1)* | Independent |
 | 2026-12-17 | SQL        | Quest: Database - SQL 1 (4/4)                                                                          | Easy       | LEFT JOIN, Self-joins, Filtering, NULL handling, Modulo, Sorting             | —          | —     | Independent |
+| 2026-12-19 | PHP        | [#146 LRU Cache](https://leetcode.com/problems/lru-cache/)                                             | Medium     | Cache Design, Hash Maps, Eviction Policies, Regression Testing               | O(n)       | O(n)  | Independent |
 
 ## Assistance Levels
 
