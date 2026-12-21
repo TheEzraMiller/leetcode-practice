@@ -15,6 +15,7 @@
 | 2026-12-17 | SQL        | Quest: Database - SQL 1 (4/4)                                                                          | Easy       | LEFT JOIN, Self-joins, Filtering, NULL handling, Modulo, Sorting             | —          | —     | Independent |
 | 2026-12-19 | PHP        | [#146 LRU Cache](https://leetcode.com/problems/lru-cache/)                                             | Medium     | Cache Design, Hash Maps, Eviction Policies, Regression Testing               | O(n)       | O(n)  | Independent |
 | 2026-12-20 | PHP        | [#1980 Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/)            | Medium     | Binary Conversion, String Formatting, Searching                              | O(n³)      | O(n)  | Independent |
+| 2026-12-21 | Python | Quest: Maths - Arithmetic and Basic Reasoning (Q1) | Easy | Sorting, Arithmetic Progression, Iteration | O(n log n) | O(n) | Independent |
 
 ## Assistance Levels
 
