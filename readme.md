@@ -3,13 +3,14 @@
 ## Progress
 
 - Problems solved: 9
-    - Easy: 6
+    - Easy: 7
     - Medium: 3
 - Languages: 
     - PHP: 4
     - TypeScript: 4
     - Python: 2
-    - Go: 1
+    - Go: 2
+    - 
     - SQL: 1
 - Quests completed: 3
     - Easy: 3
@@ -42,4 +43,10 @@ clear; python3 easy/p0125_valid_palindrome_test.py -v -k test_example_3
 ```shell
 go test ./easy -v
 go test ./easy -v -run '^TestExample1$'
+```
+
+## Run Go
+
+```shell
+go run easy/filename.go
 ```
