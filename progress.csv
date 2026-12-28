@@ -17,3 +17,7 @@ Hash Table
 Sorting
 Simulation
 Weekly Contest 489",O(n log n),O(n),Independent,https://leetcode.com/problems/toggle-light-bulbs/description/?envType=daily-question&envId=2026-12-26
+2026-12-28,Go,3964. Minimum Lights to Illuminate a Road,Medium,"Staff
+Array
+Prefix Sum
+Biweekly Contest 185",O(n²),O(n),Hints,https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question&envId=2026-12-28

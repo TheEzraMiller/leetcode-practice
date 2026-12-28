@@ -5,12 +5,12 @@
 - Problems solved: 9
     - Easy: 7
     - Medium: 3
-- Languages: 
+- Languages:
     - PHP: 4
     - TypeScript: 4
+    - Go: 3
     - Python: 2
-    - Go: 2
-    - 
+    -
     - SQL: 1
 - Quests completed: 3
     - Easy: 3
