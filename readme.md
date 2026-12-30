@@ -2,18 +2,13 @@
 
 ## Progress
 
-- Problems solved: 9
-    - Easy: 7
-    - Medium: 3
 - Languages:
     - PHP: 4
     - TypeScript: 4
     - Go: 3
-    - Python: 2
+    - Python3: 3
     -
     - SQL: 1
-- Quests completed: 3
-    - Easy: 3
 
 ## Assistance Levels
 
