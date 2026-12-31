@@ -5,7 +5,7 @@
 - Languages:
     - PHP: 4
     - TypeScript: 4
-    - Go: 3
+    - Go: 4
     - Python3: 3
     -
     - SQL: 1
