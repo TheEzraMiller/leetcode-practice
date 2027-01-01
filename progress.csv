@@ -30,3 +30,5 @@ Biweekly Contest 64",O(n),O(n),Independent,https://leetcode.com/problems/kth-dis
 2026-12-31,Go,1791. Find Center of Star Graph,Easy,"Mid Level
 Graph Theory
 Weekly Contest 232",O(1),O(1),Independent,https://leetcode.com/problems/find-center-of-star-graph/description/?envType=daily-question&envId=2026-12-31
+2027-01-01,Python3,278. First Bad Version,Easy,"Binary Search
+Interactive",O(log n),O(log n),Independent,https://leetcode.com/problems/first-bad-version/description/?envType=daily-question&envId=2027-01-01
